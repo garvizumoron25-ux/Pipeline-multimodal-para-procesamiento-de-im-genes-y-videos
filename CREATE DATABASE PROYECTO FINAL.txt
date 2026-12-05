@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS `analisis_multimedia`
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+CREATE USER IF NOT EXISTS 'proyecto'@'localhost' IDENTIFIED BY 'proyecto11';
+CREATE USER IF NOT EXISTS 'proyecto'@'127.0.0.1' IDENTIFIED BY 'proyecto11';
+ALTER USER 'proyecto'@'localhost' IDENTIFIED BY 'proyecto11';
+ALTER USER 'proyecto'@'127.0.0.1' IDENTIFIED BY 'proyecto11';
+
+GRANT ALL PRIVILEGES ON `analisis_multimedia`.* TO 'proyecto'@'localhost';
+GRANT ALL PRIVILEGES ON `analisis_multimedia`.* TO 'proyecto'@'127.0.0.1';
+FLUSH PRIVILEGES;
